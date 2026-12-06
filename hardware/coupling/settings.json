@@ -1,0 +1,84 @@
+{
+  "device": "WuYue-QPU-Qz-01-Repetition",
+  "qubit_order": [
+    "q0",
+    "q1",
+    "q2"
+  ],
+  "physical_qubits_q0_q1_q2": [
+    11,
+    12,
+    13
+  ],
+  "input_labels_per_qubit": [
+    "1",
+    "+",
+    "-",
+    "+i"
+  ],
+  "measurement_bases_per_qubit": [
+    "X",
+    "Y",
+    "Z"
+  ],
+  "joint_outcome_labels": [
+    "000",
+    "001",
+    "010",
+    "011",
+    "100",
+    "101",
+    "110",
+    "111"
+  ],
+  "settings_per_block": 1728,
+  "valid_readouts_per_setting": 4096,
+  "readout_mitigation_by_exporter": false,
+  "platform_readout_mitigation": null,
+  "pprgd": {
+    "d": 8,
+    "r": 8,
+    "loss": "sum((p-y)^2)/(2*13824)",
+    "alpha": 40,
+    "mu": 0.125,
+    "tau": 1e-07,
+    "gamma": 0.001,
+    "feasibility_tolerance": 1e-08,
+    "radius": 0.01,
+    "waiting_updates": 50,
+    "hessian_input_chunk": 4,
+    "max_updates": 8000,
+    "max_seconds": 300,
+    "initial_seed": 9241501,
+    "perturbation_seed": 9341501
+  },
+  "blocks": {
+    "base": {
+      "dataset_id": "qpt3_xt_q11_12_13_base",
+      "ideal_operation": "Identity I^{otimes 3} (zero-gate baseline)",
+      "physical_qubits_q0_q1_q2": [
+        11,
+        12,
+        13
+      ]
+    },
+    "x6": {
+      "dataset_id": "qpt3_xt_q11_12_13_x6",
+      "ideal_operation": "Identity I^{otimes 3} realized by [X^6]^{otimes 3}",
+      "physical_qubits_q0_q1_q2": [
+        11,
+        12,
+        13
+      ]
+    },
+    "cz4_ry4": {
+      "dataset_id": "qpt3_xt_q11_12_13_cz4_ry4",
+      "ideal_operation": "Identity I^{otimes 3} realized by CZ_{q0,q1}^4 tensor [R_y(+pi/2)R_y(-pi/2)]_{q2}^4",
+      "physical_qubits_q0_q1_q2": [
+        11,
+        12,
+        13
+      ]
+    }
+  }
+}

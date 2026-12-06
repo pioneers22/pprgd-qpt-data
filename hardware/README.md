@@ -1,6 +1,6 @@
 # QZ01 hardware data
 
-These files support the hardware results in Table 2 and the Pauli transfer matrices in Figure 2. For each operation, PPRGD fitted one effective three-qubit channel to a complete set of measurement counts from the WuYue QZ01 superconducting processor. The fitted channels are compared with their ideal gate operations. These comparisons include the effects of state preparation, measurement-basis rotations and readout.
+These files support the hardware results in Table 2 and the Pauli transfer matrices in Figure 2. For the differential multi-qubit coupling diagnostics on $(\mathrm{Q11},\mathrm{Q12},\mathrm{Q13})$ (Section 4.4 and Figure 3), see [coupling/README.md](coupling/README.md). For each operation, PPRGD fitted one effective three-qubit channel to a complete set of measurement counts from the WuYue QZ01 superconducting processor. The fitted channels are compared with their ideal gate operations. These comparisons include the effects of state preparation, measurement-basis rotations and readout.
 
 | Directory | Ideal operation | Physical qubits for logical $(q_0,q_1,q_2)$ | Figure 2 |
 | --- | --- | --- | --- |
