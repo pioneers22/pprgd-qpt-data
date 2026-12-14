@@ -25,7 +25,7 @@
     "preconditioner_damping": 0.125,
     "tangent_ball_radius": 0.01,
     "unperturbed_steps_after_perturbation": 50,
-    "max_matrix_updates": 4000,
+    "max_matrix_updates": 10000,
     "max_seconds": 45
   },
   "slsqp": {
